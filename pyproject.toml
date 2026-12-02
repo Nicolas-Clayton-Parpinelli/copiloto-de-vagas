@@ -1,0 +1,13 @@
+[project]
+name = "copiloto-de-vagas"
+version = "0.1.0"
+description = "Skill para o Claude e scripts em Python que ajudam a se candidatar melhor, acompanhar retornos e evitar golpes de falsa vaga."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Nicolas Clayton Parpinelli" }]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
